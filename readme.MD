@@ -14,5 +14,7 @@ Bob Ziroll
   
 [6m40s Lesson 2: Intro to Pizza app](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=400s)  
   
+[16m51s Lesson 3: Move code to TS](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1011s)  
+  
 
 
