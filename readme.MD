@@ -16,5 +16,7 @@ Bob Ziroll
   
 [16m51s Lesson 3: Move code to TS](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1011s)  
   
+[20m0s Lesson 4: Defensive coding](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1200s)  
+  
 
 
