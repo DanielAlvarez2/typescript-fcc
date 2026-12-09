@@ -20,5 +20,7 @@ Bob Ziroll
   
 [24m38s Lesson 5: Obligatory types basics lesson](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1478s)  
   
+[28m31s Lesson 6: Add type to orderId](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1711s)  
+  
 
 
