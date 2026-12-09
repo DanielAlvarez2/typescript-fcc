@@ -18,5 +18,7 @@ Bob Ziroll
   
 [20m0s Lesson 4: Defensive coding](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1200s)  
   
+[24m38s Lesson 5: Obligatory types basics lesson](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1478s)  
+  
 
 
