@@ -22,5 +22,7 @@ Bob Ziroll
   
 [28m31s Lesson 6: Add type to orderId](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1711s)  
   
+[29m58s Lesson 7: Defining custom types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1797s)  
+  
 
 
