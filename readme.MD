@@ -24,7 +24,9 @@ Bob Ziroll
   
 [29m58s Lesson 7: Defining custom types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=1797s)  
   
-[33m47s Lesson 7: Defining custom types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2027s)  
+[33m47s Lesson 8: Adding a Pizza type](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2027s)  
+  
+[38m04s Lesson 9: Nested object types (5)](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2284s)  
   
 
 
