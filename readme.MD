@@ -36,5 +36,7 @@ Bob Ziroll
   
 [52m4s 41% Lesson 13: Type orderQueue](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3124s)  
   
+[56m18s 45% Lesson 14: Literal Types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3378s)  
+  
 
 
