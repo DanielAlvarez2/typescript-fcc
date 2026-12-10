@@ -1,0 +1,24 @@
+{
+  "name": "typescript-fcc",
+  "version": "1.0.0",
+  "description": "[Learn TypeScript - Full Course | freeCodeCamp.org](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=0s)",
+  "main": "calc.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DanielAlvarez2/typescript-fcc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DanielAlvarez2/typescript-fcc/issues"
+  },
+  "homepage": "https://github.com/DanielAlvarez2/typescript-fcc#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
