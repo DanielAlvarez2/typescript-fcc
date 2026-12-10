@@ -33,3 +33,5 @@ function displayInfo(person){
 }
 
 displayInfo(person1)
+
+let people:Person[] = [person1,person2]

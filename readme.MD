@@ -34,5 +34,7 @@ Bob Ziroll
   
 [47m24s 38% Lesson 12: Typing arrays](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2844s)  
   
+[52m4s 41% Lesson 13: Type orderQueue](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3124s)  
+  
 
 
