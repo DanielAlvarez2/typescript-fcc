@@ -3,6 +3,6 @@ function seconds(h,m,s){
   console.log(`${h}h ${m}m ${s}s`)
   return h*60*60 + m*60 + s
 }
-const current = seconds(0,46,2)
+const current = seconds(0,47,24)
 console.log(current + 's')
 console.log(((current/totalSeconds)*100).toFixed(0) + '%')

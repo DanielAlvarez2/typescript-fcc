@@ -32,5 +32,7 @@ Bob Ziroll
   
 [46m2s 36% Lesson 11: Adding an Order type](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2762s)  
   
+[47m24s 38% Lesson 12: Typing arrays](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2844s)  
+  
 
 

@@ -1,7 +1,14 @@
+type Order = {
+  id:number,
+  pizza:Pizza,
+  status:string,
+}
+
 type Pizza = {
   name:string,
   price:number
 }
+
 const menu = [
   {name:'Margherita',price:8},
   {name:'Pepproni',price:10},
