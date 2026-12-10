@@ -30,5 +30,7 @@ Bob Ziroll
   
 [43m18s 34% Lesson 10: Optional properties - 6](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2598s)  
   
+[46m2s 36% Lesson 11: Adding an Order type](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2762s)  
+  
 
 
