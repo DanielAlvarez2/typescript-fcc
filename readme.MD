@@ -28,5 +28,7 @@ Bob Ziroll
   
 [38m04s Lesson 9: Nested object types (5)](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2284s)  
   
+[43m18s 34% Lesson 10: Optional properties - 6](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=2598s)  
+  
 
 
