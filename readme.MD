@@ -38,7 +38,9 @@ Bob Ziroll
   
 [56m18s 45% Lesson 14: Literal Types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3378s)  
   
-[59m2s 47% Lesson 15: Unions](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3378s)  
+[59m2s 47% Lesson 15: Unions](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3542s)  
+  
+[1h2m3s 49% Lesson 16: Update order status to use literal type unions](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3723s)  
   
 
 
