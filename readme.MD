@@ -42,5 +42,7 @@ Bob Ziroll
   
 [1h2m3s 49% Lesson 16: Update order status to use literal type unions](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3723s)  
   
+[1h5m4s 52% Lesson 17: Add ids to pizzas](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=3904s)  
+  
 
 
