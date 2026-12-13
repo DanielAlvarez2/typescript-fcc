@@ -22,6 +22,14 @@ let cashInRegister = 100
 const orderQueue:Order[] = []
 let nextOrderId = 1
 
+function getPizzaDetail(identifier:string | number){
+  if(typeof identifier == 'string'){
+    return menu.find(pizza=>pizza.name.toLowerCase() == identifier.toLowerCase())
+  }else{
+    return menu.find(pizza=>pizza.id == identifier)
+  }
+}
+
 function addNewPizza(pizzaObj:Pizza){
   menu.push(pizzaObj)
 }
