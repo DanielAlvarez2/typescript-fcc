@@ -1,2 +1,0 @@
-let userRole = 'member';
-export {};

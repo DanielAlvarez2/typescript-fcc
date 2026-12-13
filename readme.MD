@@ -50,5 +50,7 @@ Bob Ziroll
   
 [1h15m0s 59% Lesson 20: Function return types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4500s)  
   
+[1h18m0s 62% Lesson 21: TS-specific types: any](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4680s)  
+  
 
 
