@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 let person1 = {
     name: 'Joe',
     age: 42,
@@ -15,8 +13,9 @@ let person2 = {
         country: 'USA',
     }
 };
-function displayInfo(person) {
-    console.log(`${person.name} lives at ${person.address.street}`);
-}
-displayInfo(person1);
+// function displayInfo(person:Person){
+//   console.log(`${person.name} lives at ${person.address.street}`)
+// }
+// displayInfo(person1)
 let people = [person1, person2];
+export {};

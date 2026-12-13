@@ -28,10 +28,10 @@ let person2:Person = {
   }  
 }
 
-function displayInfo(person){
-  console.log(`${person.name} lives at ${person.address.street}`)
-}
+// function displayInfo(person:Person){
+//   console.log(`${person.name} lives at ${person.address.street}`)
+// }
 
-displayInfo(person1)
+// displayInfo(person1)
 
 let people:Person[] = [person1,person2]

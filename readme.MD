@@ -48,5 +48,7 @@ Bob Ziroll
   
 [1h12m45s 58% Lesson 19: Be explicit whenever you can](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4365s)  
   
+[1h15m0s 59% Lesson 20: Function return types](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4500s)  
+  
 
 
