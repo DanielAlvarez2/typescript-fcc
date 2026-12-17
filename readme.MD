@@ -54,5 +54,7 @@ Bob Ziroll
   
 [1h20m55s 64% Lesson 22: Add return type to getPizzaDetail](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4855s)  
   
+[1h24m18s 67% Lesson 23: Void return type](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=5058s)  
+  
 
 
