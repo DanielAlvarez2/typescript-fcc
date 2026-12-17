@@ -52,5 +52,7 @@ Bob Ziroll
   
 [1h18m0s 62% Lesson 21: TS-specific types: any](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4680s)  
   
+[1h20m55s 64% Lesson 22: Add return type to getPizzaDetail](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=4855s)  
+  
 
 
