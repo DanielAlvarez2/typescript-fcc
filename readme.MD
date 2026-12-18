@@ -56,5 +56,7 @@ Bob Ziroll
   
 [1h24m18s 67% Lesson 23: Void return type](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=5058s)  
   
+[1h26m16s 68% Lesson 24: Add automatic ids to menu items](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=5176s)  
+  
 
 
