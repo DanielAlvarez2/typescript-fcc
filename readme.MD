@@ -58,5 +58,7 @@ Bob Ziroll
   
 [1h26m16s 68% Lesson 24: Add automatic ids to menu items](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=5176s)  
   
+[1h30m39s 72% Lesson 25: Utility types & Partial](https://www.youtube.com/watch?v=SpwzRDUQ1GI&t=5439s)  
+  
 
 

@@ -1,9 +1,13 @@
+let nextPizzaId = 1;
 const menu = [
-    { id: 1, name: 'Margherita', price: 8 },
-    { id: 2, name: 'Pepproni', price: 10 },
-    { id: 3, name: 'Hawaiian', price: 10 },
-    { id: 4, name: 'Veggie', price: 9 },
+    { id: nextPizzaId++, name: 'Margherita', price: 8 },
+    { id: nextPizzaId++, name: 'Pepproni', price: 10 },
+    { id: nextPizzaId++, name: 'Hawaiian', price: 10 },
+    { id: nextPizzaId++, name: 'Veggie', price: 9 },
 ];
+addNewPizza({ id: nextPizzaId++, name: 'Chicken Bacon Ranch', price: 12 });
+addNewPizza({ id: nextPizzaId++, name: 'BBQ Chicken', price: 12 });
+addNewPizza({ id: nextPizzaId++, name: 'Spicy Sausage', price: 11 });
 let cashInRegister = 100;
 const orderQueue = [];
 let nextOrderId = 1;
@@ -41,9 +45,6 @@ function completeOrder(orderId) {
     order.status = 'completed';
     return order;
 }
-addNewPizza({ id: 5, name: 'Chicken Bacon Ranch', price: 12 });
-addNewPizza({ id: 6, name: 'BBQ Chicken', price: 12 });
-addNewPizza({ id: 7, name: 'Spicy Sausage', price: 11 });
 placeOrder('Chicken Bacon Ranch');
 completeOrder(1);
 console.log('Menu:', menu);
