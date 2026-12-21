@@ -12,9 +12,12 @@ const users: User[] = [
 ]
 
 function updateUser(id:any,updates:any){
-
+  // Find the user in the array by the id
+  // Use Object.assign to update the found user in place.
+  // Check MDN if you need help with using Object.assign
 }
 
+// Example updates:
 updateUser(1,{username:'new_john_doe'})
 updateUser(4,{role:'contributor'})
 
