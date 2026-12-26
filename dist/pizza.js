@@ -5,9 +5,12 @@ const menu = [
     { id: nextPizzaId++, name: 'Hawaiian', price: 10 },
     { id: nextPizzaId++, name: 'Veggie', price: 9 },
 ];
-addNewPizza({ id: nextPizzaId++, name: 'Chicken Bacon Ranch', price: 12 });
-addNewPizza({ id: nextPizzaId++, name: 'BBQ Chicken', price: 12 });
-addNewPizza({ id: nextPizzaId++, name: 'Spicy Sausage', price: 11 });
+function addNewPizza(name, price) {
+    menu.push({ id: nextPizzaId++, name, price });
+}
+addNewPizza('Chicken Bacon Ranch', 12);
+addNewPizza('BBQ Chicken', 12);
+addNewPizza('Spicy Sausage', 11);
 let cashInRegister = 100;
 const orderQueue = [];
 let nextOrderId = 1;
@@ -21,9 +24,6 @@ export function getPizzaDetail(identifier) {
     else {
         throw new TypeError('Parameter "identifier" must be either a string or a number');
     }
-}
-function addNewPizza(pizzaObj) {
-    menu.push(pizzaObj);
 }
 function placeOrder(pizzaName) {
     const selectedPizza = menu.find(pizzaObj => pizzaObj.name === pizzaName);

@@ -11,16 +11,22 @@ const users: User[] = [
   {id:4, username: 'charlie_brown',role:'member'},
 ]
 
+
 function updateUser(id:number,updates:any){
+  console.log(users)
   const foundUser = users.find(user=>user.id == id)
-  
-  // Find the user in the array by the id
-  // Use Object.assign to update the found user in place.
-  // Check MDN if you need help with using Object.assign
+  if(!foundUser){
+    console.error('User not found')
+    return
+  }
+  console.log(id)
+  console.log(updates)
+  console.log(foundUser)
+  Object.assign(foundUser,updates)
+  console.log(users)
 }
 
 // Example updates:
 updateUser(1,{username:'new_john_doe'})
 updateUser(4,{role:'contributor'})
 
-console.log(users)
